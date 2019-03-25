@@ -1,5 +1,6 @@
 ### Started by RWW and PP
 ### This version of March 26, 2019
+### Should add N of cis eQTLs with LRS > 23 (LOD > 5) and with LRS > 46 (LOD > 10)
 
 
 | Tissue        |N sets      | Type  | Sex Subgroups |   Details_on_Groups   | GN Numbers | N | Platform| Rows| Notes
