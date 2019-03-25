@@ -2,8 +2,8 @@
 ### This version of March 26, 2019
 
 
-| Tissue        | Datasets      | Type  | Sex Subgroups | Detail | GN Numbers | N | Platform| Rows| Notes
-| ------------- |:-------------:| -----:| -------------------:|:--------------|:------------|-----:|:-------|-----:|:-------|
+| Tissue        |N sets      | Type  | Sex Subgroups |   Details_on_Groups   | GN Numbers | N | Platform| Rows| Notes
+| ------------- |:-------------:| -----:| -------------------:|:-------------|:------------|-----:|:-------|-----:|:-------|
 | Phenotypes | 1 | diverse | both | many |[GN602](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=602)|37| Affy 2.0 ST|7563| PheWAS resource|
 | Genotypes | 1 | DNA | both | 2017 version |[GN600](http://datafiles.genenetwork.org/download/GN600/BXD_current.geno)|198| Affy, GigaMUGA, other |7300| SNPs, SSLPs, eQTLs|
 | Adipose tissue | 1 | mRNA | male | brown fat, chow diet |[GN469](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=469)|37| Affy 2.0 ST|41345, 269751| gene and exon level analysis|
