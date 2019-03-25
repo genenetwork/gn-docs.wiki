@@ -1,6 +1,7 @@
 ### Started by RWW and PP
 ### This version of March 26, 2019
-#### Should add N of cis eQTLs with LRS > 23 (LOD > 5) and with LRS > 46 (LOD > 10)
+#### QC metrics added LRS > 23 and Max LRS
+#### Work with Arthur and Pjotr to generate from input of metadata by clients and annotators
 
 
 |Index| Tissue        |DataSet ID     | Type  | Sex Subgroups |   Treatment   | GN Numbers | N | Platform| Trait Rows| Study Notes| N QTLs LOD>5| Highest LRS| QC Notes|
