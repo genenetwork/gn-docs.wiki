@@ -1,9 +1,8 @@
-### Started by RWW and PP
-### This version of March 26, 2019
-#### QC metrics added LRS > 23 and Max LRS
-#### Work with Arthur and Pjotr to generate from input of metadata by clients and annotators
-##### Questions: Could add transform types (RMA, PDNN, MAS5, Log2). Could add contact. Could add GEO GSE. 
-
+# BXD Resource Overview Table
+## Data sets needing Arthur's help: Rows 5, 6, 20-24
+#### Started March 26, 2019 (R Williams and P Prins). This version of March 27, 2019 by RW. 
+#### Questions: Could add transform types (RMA, PDNN, MAS5, Log2). Could add GEO GSE. 
+#
 
 
 | Index | GN Menu Type Name  | Data Source and Date | Systems | Data Group ID | Data Type | Sex | Stage Age |  Treatment | GN IDs | N | Platform | Trait Rows | Study Notes | N QTLs LOD>5 | Highest LRS | QC Notes | Contact |
@@ -32,4 +31,3 @@
 |22| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | male | adult | control |[GN465](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=465) | 40 | Affy Gene 2.0ST | 269751 | exon level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID| Weikuan Gu <wgu@uthsc.edu> |
 |23| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | female | adult | control |[GN466](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=466) | 40 | Affy Gene 2.0ST | 41345 | gene level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID | Weikuan Gu <wgu@uthsc.edu> |
 |24| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | female | adult | control |[GN467](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=467) | 40 | Affy Gene 2.0ST | 269751 | exon level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID | Weikuan Gu <wgu@uthsc.edu> |
-
