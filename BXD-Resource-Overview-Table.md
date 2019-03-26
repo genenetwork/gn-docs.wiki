@@ -1,7 +1,7 @@
 # BXD Resource Overview Table
 ## Data sets needing Arthur's help: Rows 5, 6, 20-24
-#### Started March 26, 2019 (R Williams and P Prins). This version of March 27, 2019 by RW. 
-#### Questions: Could add transform types (RMA, PDNN, MAS5, Log2). Could add GEO GSE. 
+#### Started March 26, 2019 (R Williams and P Prins)
+#### Question: What field types will users want to search and need?  
 #
 
 
