@@ -1,7 +1,7 @@
 # BXD Resource Overview Table
-## Data sets needing Arthur's help: Rows 5, 6, 20-24
+## Data sets needing Arthur's help: Rows 5, 20-24
 #### Started March 26, 2019 (R Williams and P Prins)
-#### Question: What field types will users want to search and need?  
+#### Question: What other field types will users want to search and need?  
 #
 
 
@@ -31,3 +31,4 @@
 |22| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | male | adult | control |[GN465](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=465) | 40 | Affy Gene 2.0ST | 269751 | exon level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID| Weikuan Gu <wgu@uthsc.edu> |
 |23| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | female | adult | control |[GN466](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=466) | 40 | Affy Gene 2.0ST | 41345 | gene level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID | Weikuan Gu <wgu@uthsc.edu> |
 |24| Bone Femur | UTHSC (Oct2013) | musculoskeletal system, immune system | 183 | mRNA | female | adult | control |[GN467](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=467) | 40 | Affy Gene 2.0ST | 269751 | exon level | NA | NA | QC problems, compute QTL REAPER, no metadata, should add Study ID | Weikuan Gu <wgu@uthsc.edu> |
+|25| Brain | UTHSC (Nov2012) | nervous system, brain | 157 | mRNA | both | adult | control |[GN164](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=164) | 28 | RNAseq rRNA-depleted | 26408 | gene level | 449 | 102.6 | SOLiD RPKM untrimmed, extensively error corrected | Robert Williams <rwilliams@uthsc.edu> |
