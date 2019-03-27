@@ -1,7 +1,2 @@
 Welcome to the gn-docs wiki!
-
-This is the home page where you can start.
-
-# Testing a header
-
-Paragraph
+If you need help getting started adding to gn-docs, please contact Pjotr Prins or Rob Williams.
