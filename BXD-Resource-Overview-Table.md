@@ -1,5 +1,5 @@
 # BXD Resource Overview Table
-## Data sets needing Arthur's help: Rows 5, 20-24
+## Data sets needing Arthur's help: Rows 20-24
 #### Started March 26, 2019 (R Williams and P Prins)
 #### This table way too big for markup to be an effective long term solution, but at least now we have a table architecture
 
