@@ -1,8 +1,7 @@
 # BXD Resource Overview Table
 ## Data sets needing Arthur's help: Rows 5, 20-24
 #### Started March 26, 2019 (R Williams and P Prins)
-#### Question: What other field types will users want to search and need?  
-#
+#### This table way too big for markup to be an effective long term solution, but at least now we have a table architecture
 
 
 | Index | GN Menu Type Name  | Data Source and Date | Systems | Data Group ID | Data Type | Sex | Stage Age |  Treatment | GN IDs | N | Platform | Trait Rows | Transform | Units | Study Notes | N QTLs LOD>5 | Highest LRS | QC Notes | Contact |
