@@ -4,8 +4,8 @@
 #### This table way too big for markup to be an effective long term solution, but at least now we have a table architecture
 
 
-| Index | GN Menu Type Name  | Data Source and Date | Systems | Data Group ID | Data Type | Sex | Stage Age |  Treatment | GN IDs | N | Platform | Trait Rows | Transform | Units | Study Notes | N QTLs LOD>5 | Highest LRS | QC Notes | Contact |
-|------:| ------------------ |:---------------------|:--------|:-------------:| :---------| :---| :---------|:-----------|:-------|--:|:---------|-----------:|:----------|:------|:-------------|------------:|------------:|:---------|:--------|
+| Index | GN Menu Type Name  | Data Source and Date | Systems | Study ID | Data Type | Sex | Stage Age |  Treatment | GN IDs | N | Platform | Trait Rows | Transform | Units | Study Notes | N QTLs LOD>5 | Highest LRS | QC Notes | Contact |
+|------:| ------------------ |:---------------------|:--------|:---------:| :--------| :---| :---------|:----------------|:-------|--:|:---------|-----------:|:----------|:------|:-------------|------------:|------------:|:---------|:--------|
 |1| Phenotypes | BXD Phenotypes | all | GN602 | diverse | both | adult | many | [GN602](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=602) | 37 | many | 7563 | transform | units |  also includes some metagenomic and metabolite data | 264 | NA | work in progress | Robert Williams <rwilliams@uthsc.edu> |
 |2| Genotypes | BXD Genotypes| genomics | GN600 | DNA | both | adult | control | [GN600](http://datafiles.genenetwork.org/download/GN600/BXD_current.geno) | 198 | Affy, GigaMUGA, other | 7300 | transform | units | SNPs, SSLPs, eQTLs| NA | NA | upgrading with 152 full genome sequences | Robert Williams <rwilliams@uthsc.edu> |
 |3| Adipose tissue, brown fat | EPFL/LISP (Oct2013) | metabolism | 178 | mRNA | male | adult| control chow diet | [GN469](http://gn1.genenetwork.org/webqtl/main.py?FormID=sharinginfo&GN_AccessionId=469) | 37 | Affy Gene 2.0ST | 41345 | transform | units | gene level analysis | 1166 | 147.4 | QC by eQTL fine | Johan Auwerx <johan.auwerx@epfl.ch> |
